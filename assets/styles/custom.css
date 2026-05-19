@@ -1,0 +1,42 @@
+@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap");
+
+/* Tipografías de alta gama */
+.font-serif-premium {
+  font-family: "Cinzel", serif;
+}
+
+.font-sans-premium {
+  font-family: "Inter", sans-serif;
+}
+
+/* Variables de color personalizadas para destellos dorados */
+.text-gold {
+  color: #c5a880;
+}
+
+.bg-gold {
+  background-color: #c5a880;
+}
+
+.border-gold {
+  border-color: #c5a880;
+}
+
+.hover\:text-gold-light:hover {
+  color: #e5cb9f;
+}
+
+.hover\:bg-gold-light:hover {
+  background-color: #e5cb9f;
+}
+
+/* Suavizado de transiciones globales */
+html {
+  scroll-behavior: smooth;
+  background-color: #0b0b0b;
+}
+
+/* Clases de utilidad para placeholders de imágenes con tono sobrio */
+.bg-legal-placeholder {
+  background: linear-gradient(135deg, #161616 0%, #222222 100%);
+}
